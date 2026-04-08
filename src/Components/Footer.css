@@ -1,0 +1,104 @@
+.footer{
+  background:#fff;
+  font-family:Arial;
+}
+
+/* TOP */
+.footer-top{
+  display:flex;
+  justify-content:space-between;
+  padding:50px 80px;
+  flex-wrap:wrap;
+}
+
+/* BRAND */
+.footer-brand{
+  max-width:250px;
+}
+
+.brand-logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.brand-logo img{
+  width:160px;
+}
+
+.footer-brand p{
+  color:#666;
+  font-size:14px;
+  margin:15px 0;
+  line-height:1.5;
+}
+
+.socials{
+  display:flex;
+  gap:12px;
+}
+
+.socials svg{
+  background:#e5e7eb;
+  padding:10px;
+  border-radius:50%;
+  font-size:14px;
+  cursor:pointer;
+}
+
+/* COLUMNS */
+.footer-columns{
+  display:flex;
+  gap:60px;
+  flex-wrap:wrap;
+}
+
+.footer-columns div{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.footer-columns h4{
+  margin-bottom:10px;
+}
+
+.footer-columns a{
+  text-decoration:none;
+  color:#6b7280;
+  font-size:14px;
+}
+
+.footer-columns a:hover{
+  color:#2563eb;
+}
+
+/* APP BUTTONS */
+.apps img{
+  width:140px;
+  margin-bottom:10px;
+  cursor:pointer;
+}
+
+/* BOTTOM */
+.footer-bottom{
+  border-top:1px solid #e5e7eb;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 80px;
+  font-size:14px;
+  color:#6b7280;
+  background-color: #f4f7f9;
+}
+
+.language{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  cursor:pointer;
+}
+
+.language img{
+  width:20px;
+}
